@@ -2,6 +2,10 @@
 
 # Laravel Rust LGPD DSAR
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-dsar?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-dsar/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-dsar/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-dsar/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-lgpd-dsar?style=flat-square)](LICENSE.md)
+
 LGPD data subject requests (art. 18) for [Laravel for Rust](https://laravel.com/rust): open a request, verify the requester, fulfil access and portability (a JSON export written to a disk) and anonymization and deletion (the privacy engine's erasure) on their own, answer the other rights by hand, track the 15-day deadline (art. 19, II) and list overdue requests. Exports and erasure run on [laravel-rust-privacy](https://github.com/jeffersongoncalves/laravel-rust-privacy) over the models declared on [laravel-rust-lgpd](https://github.com/jeffersongoncalves/laravel-rust-lgpd).
 
 Rust port of [jeffersongoncalves/laravel-lgpd-dsar](https://github.com/jeffersongoncalves/laravel-lgpd-dsar).
