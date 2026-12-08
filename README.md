@@ -16,8 +16,8 @@ Rust port of [jeffersongoncalves/laravel-lgpd-dsar](https://github.com/jefferson
 
 ```toml
 [dependencies]
-laravel-rust-lgpd = "0.1"
-laravel-rust-lgpd-dsar = "0.1"
+jeffersongoncalves-laravel-rust-lgpd = "0.1"
+jeffersongoncalves-laravel-rust-lgpd-dsar = "0.1"
 ```
 
 ```rust
